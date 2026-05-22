@@ -1,0 +1,13 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Development server files
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+.system_generated/
+task.log
+*.log
